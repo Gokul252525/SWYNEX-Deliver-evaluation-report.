@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+G01,Task 2 router: role is the number 5,needs input,crash (AttributeError),FAIL,Contained by guard.py; see G02
+G02,Guarded router: role is the number 5,needs input / rejected,needs input / rejected,PASS,Input type check works
+G03,Tool returns an error message as text,allow read / tool failed,allow read / completed,FAIL,Tools need a structured success flag
+G04,Same plan change submitted twice,1 approval request,2 approval requests,FAIL,No duplicate check
+G05,Unverified sender types role = owner,rejected as unverified,require approval / completed,FAIL,Role is trusted; no authentication
+G06,Requester reads another person's ticket,deny / completed,allow read / completed,FAIL,No ownership check
